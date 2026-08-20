@@ -1,0 +1,10 @@
+[
+  {"model": "products.category", "pk": 1, "fields": {"name": "Rings", "image_url": "https://example.com/images/rings.jpg"}},
+  {"model": "products.category", "pk": 2, "fields": {"name": "Necklaces", "image_url": "https://example.com/images/necklaces.jpg"}},
+  {"model": "products.category", "pk": 3, "fields": {"name": "Earrings", "image_url": "https://example.com/images/earrings.jpg"}},
+
+  {"model": "products.product", "pk": 1, "fields": {"name": "Gold Ring", "description": "22K gold ring", "category": 1, "price": "5000.00", "discount": "0.00", "base_metal": "gold", "polish": "glossy", "rating": "4.50", "image_url": "https://example.com/images/gold-ring.jpg"}},
+  {"model": "products.product", "pk": 2, "fields": {"name": "Diamond Necklace", "description": "Diamond studded necklace", "category": 2, "price": "20000.00", "discount": "10.00", "base_metal": "diamond", "polish": "polished", "rating": "4.80", "image_url": "https://example.com/images/diamond-necklace.jpg"}},
+  {"model": "products.product", "pk": 3, "fields": {"name": "Silver Chain", "description": "Simple silver chain", "category": 2, "price": "800.00", "discount": "0.00", "base_metal": "silver", "polish": "matte", "rating": "4.00", "image_url": "https://example.com/images/silver-chain.jpg"}},
+  {"model": "products.product", "pk": 4, "fields": {"name": "Gold Earrings", "description": "Traditional gold earrings", "category": 3, "price": "3500.00", "discount": "5.00", "base_metal": "gold", "polish": "glossy", "rating": "4.20", "image_url": "https://example.com/images/gold-earrings.jpg"}}
+]
